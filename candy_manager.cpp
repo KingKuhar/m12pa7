@@ -1,9 +1,9 @@
-// candy_manager.cpp
+﻿// candy_manager.cpp
 // D. Singletary
 // 11/20/24
 // manage a persistent candy list
 // A. Williamson
-// December 8, 2026
+// December 9, 2026
 // Saves the candy list to candies.txt with fixed-width columns on exit.
 
 #include <iostream>
